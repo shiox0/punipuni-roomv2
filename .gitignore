@@ -1,0 +1,21 @@
+# 個人的なセーブデータ
+room.json
+room*.json
+*room*.json
+
+# 作業中バックアップ
+index_backup_*.html
+index_catalog-list.html
+punipuni-room-plus_*.html
+
+# Unity 用バイナリ・配布物（別管理）
+*.unitypackage
+*.zip
+punipuniRoom-importer*/
+
+# カタログ書き出し（生成物）
+catalog.json
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
